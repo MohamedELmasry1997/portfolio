@@ -1,0 +1,238 @@
+
+*{
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+a{
+  text-decoration: none;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background-color: #05081c !important;
+  }
+
+  .nav-link{
+    color: white !important;
+  }
+
+ .nav-item{
+    position: relative;
+ }
+
+ .nav-item::after{
+    content: '';
+    position: absolute;
+    background-color: #09c;
+    width: 0;
+    height: 2px;
+    left: 5px;
+    bottom: 5px;
+    transition: 0.5s;
+ }
+ .nav-item:hover::after{
+  width: 100%;
+ }
+
+
+
+
+
+
+ .myImg{
+  width: 500px;
+  height: 500px;
+  background-color: transparent;
+  border: 5px solid #09c;
+  border-radius: 50%;
+  overflow: hidden;
+  
+  max-width: 90vw;
+  max-height: 90vw;
+  
+
+  transition:all 0.5s;
+
+ }
+ .myImg:hover {
+  transform: translateY(20px);
+ 
+
+
+  transition:all 0.5s;
+ }
+
+
+ .hero-section{
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+ }
+.icons a{
+  color: white !important;
+  transition: 0.5s;
+
+}
+.icons a:hover{
+  color: #09c !important;
+  transition: 0.5s;
+}
+
+.myFont{
+  font-size: 60px;
+}
+body{
+  position: relative;
+  /* max-width: 100%; */
+}
+.up{
+  position: fixed;
+  right: 10px;
+  bottom: 0;
+  z-index: 9999;
+}
+
+.card{
+  
+  border-radius: 20px;
+  
+}
+.card-body .fa-html5{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+
+  
+}
+
+.card:hover .fa-html5{
+  color: orangered;
+  transition: 0.5s;
+}
+
+
+
+
+.card-body .fa-css3{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+
+.card:hover .fa-css3{
+  color: #09c;
+  transition: 0.5s;
+}
+
+
+.card-body .fa-js{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+
+.card:hover .fa-js{
+  color: rgba(255, 234, 0, 0.856);
+  transition: 0.5s;
+}
+
+
+.fa-t{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+.card:hover .fa-t{
+  color: #09c;
+  transition: 0.5s;
+  
+}
+
+
+.card-body .fa-bootstrap{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+
+.card:hover .fa-bootstrap{
+  color: rgba(59, 36, 211, 0.856);
+  transition: 0.5s;
+}
+
+
+
+
+
+.card-body .fa-sass{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+
+.card:hover .fa-sass{
+  color: #cb6598;
+  transition: 0.5s;
+}
+
+
+
+
+.card-body .fa-angular{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+
+.card:hover .fa-angular{
+  color: #e01010;
+  transition: 0.5s;
+}
+
+
+
+
+.card-body .fa-npm{
+  font-size: 150px;
+  color: #05081c;
+  transition: 0.5s;
+}
+
+.card:hover .fa-npm{
+  color: #d34040;
+  transition: 0.5s;
+}
+
+
+.rounded-image{
+  border: 2px solid #514f4fcf;
+  padding: 10px;
+  border-radius: 10px;
+  transform: scale(1);
+  transition: 0.5s;
+
+} 
+.caption p {
+  font-size: 12px;
+}
+.item{
+  /* max-height: 650px; */
+  overflow: hidden;
+}
+.col-md-4:hover .rounded-image{
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+
+footer{
+    background-color: #05081c !important;
+
+}
+
+
+
